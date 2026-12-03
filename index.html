@@ -1460,7 +1460,7 @@ async function analyzePending(){
 function paletteRows(box,r){
   box.textContent='';
   if(!r.palette.length){
-    box.append(h('p',{class:'nomatch',text:r.nails?'Não encontrei unhas nessa imagem. Toque numa unha para escolher a cor.':'Ainda não identifiquei as unhas desta imagem.'}));
+    box.append(h('p',{class:'nomatch',text:(r.nails||!S.sample)?'Toque numa unha na imagem para escolher a cor dela. Pode tocar em mais de uma.':'Ainda não identifiquei as unhas desta imagem.'}));
     return;
   }
   if(!S.items.length)box.append(h('p',{class:'nomatch',text:'Cadastre alguns esmaltes na Coleção para ver quais combinam com essas cores.'}));

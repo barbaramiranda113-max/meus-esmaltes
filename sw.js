@@ -1,4 +1,4 @@
-var V='esmaltes-v1';
+var V='esmaltes-v2';
 var SHELL=['./','index.html','shim.js','manifest.webmanifest','icons/icon-192.png','icons/icon-512.png','icons/icon-maskable-512.png',
  'fonts/kaushan-script-latin-400-normal.woff2','fonts/caveat-latin-400-normal.woff2','fonts/caveat-latin-700-normal.woff2','fonts/cinzel-latin-400-normal.woff2','fonts/cinzel-latin-600-normal.woff2',
  'fonts/instrument-sans-latin-400-normal.woff2','fonts/instrument-sans-latin-500-normal.woff2','fonts/instrument-sans-latin-600-normal.woff2','fonts/instrument-sans-latin-700-normal.woff2'];
